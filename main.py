@@ -7,6 +7,7 @@ Stdlib only.
 
 import os
 
+# Sharpness here means the call can be proven wrong by tomorrow's close, not just argued about.
 ENTRY = (
     "SHORT ETH to $1,381.29 on Dec 10: daily RSI 29 and MACD still below its "
     "signal keep the 7-day slide going, so the $1,381.29 support breaks next. "
